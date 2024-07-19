@@ -1,1 +1,0 @@
-[Project Webpage](https://deepthepatel.github.io/website/blackjack.html)
