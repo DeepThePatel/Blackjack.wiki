@@ -4,4 +4,6 @@ Here you can view more information about the project including: documentation, w
 
 Download the latest release and give it a try! Instructions on how to run the application are provided in the README.
 
+Feel free to reach out and provide and comments or suggestions you may have.
+
 To view the project webpage on my personal website, click [here](https://deepthepatel.github.io/website/blackjack.html).
