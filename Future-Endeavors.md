@@ -1,6 +1,6 @@
 Data collection:
 * Amount of hands played
-* Time spent playing?
+* Time spent playing
 * Amount of blackjack hands received
 
 Implementing ability to use email for account recovery
