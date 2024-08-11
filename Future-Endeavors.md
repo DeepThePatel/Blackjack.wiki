@@ -5,4 +5,4 @@ Implementing a UI to display users win/loss rate
 <br>
 
 # Ultimate goal
-To build a full-stack mobile application using this console application as the groundwork.
+To develop a full-stack mobile application using this console application as the groundwork.
