@@ -133,7 +133,7 @@ The dealer will continue to draw cards until they either land on at least a soft
 
 <br>
 
-<h2>Rules of Blackjack</h2>
+<h3>Rules of Blackjack</h3>
 
 This program follows Bicycle Cards official [blackjack rules](https://bicyclecards.com/how-to-play/blackjack).
 
