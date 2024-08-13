@@ -11,4 +11,4 @@ Blackjack is a console-based C# .NET application simulating the nature of a real
 
 Download the latest release [here](https://github.com/DeepThePatel/Blackjack/releases).
 
-For download instructions, the rules of the game, and to read more about game functionality, review the [installation](https://github.com/DeepThePatel/Blackjack/wiki/Software-Documentation#installation) section of the software documentation.
+For download instructions, the rules of the game, and to read more about game functionality, review the [README.md](https://github.com/DeepThePatel/Blackjack/blob/main/README.md).
