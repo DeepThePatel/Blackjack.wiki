@@ -15,13 +15,15 @@
 
 <h1>Installation</h1>
 
-* Download the .ZIP folder from the [latest release](https://github.com/DeepThePatel/Blackjack/releases) for your respective operating system. Currently there are options for **Windows** and **OSX**
+* Download the .ZIP folder from the [latest release](https://github.com/DeepThePatel/Blackjack/releases) for your respective operating system. Currently there are options for **Windows** and **macOS**
 
 * Unzip the folder in your desired location
 
 * Launch the Blackjack.exe application
 
-Alternatively, you may also clone the repostory to your local machine:
+<br>
+
+_Alternatively, you may also clone the repostory to your local machine:_
 
 * Ensure you have the [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) installed
 
