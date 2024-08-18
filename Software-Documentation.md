@@ -15,7 +15,7 @@
 
 <h1>Installation</h1>
 
-* Download the .ZIP folder from the [latest release](https://github.com/DeepThePatel/Blackjack/releases) for your respective operating system. Currently there are options for **Windows** and **macOS**
+* Download the .ZIP folder from the [latest release](https://github.com/DeepThePatel/Blackjack/releases) for your respective operating system (Windows, macoS, Linux)
 
 * Unzip the folder in your desired location
 
