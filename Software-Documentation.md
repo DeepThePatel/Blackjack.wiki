@@ -8,7 +8,7 @@
 
 **IDEs Used:** Visual Studio Community 2022 17.10.5, Visual Studio Code 1.92.1
 
-**External Services Used:** Amazon Web Services (AWS), Microsoft SQL Server Management Studio (SSMS)
+**External Services Used:** Amazon Web Services (AWS), Microsoft SQL Server Management Studio (SSMS), Docker
 
 <br>
 <br>
