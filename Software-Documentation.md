@@ -15,36 +15,66 @@
 
 <h1>Installation</h1>
 
-* Download the .ZIP folder from the [latest release](https://github.com/DeepThePatel/Blackjack/releases) for your respective operating system (Windows, macoS, Linux)
-
-* Unzip the folder in your desired location
-
-* Launch the Blackjack.exe application
+_You may choose either of the three methods that best suits you_
 
 <br>
 
-_Alternatively, you may also clone the repostory to your local machine:_
+**Download the .ZIP**
+1. Download the [latest release](https://github.com/DeepThePatel/Blackjack/releases) .ZIP folder for your respective OS
+2. Unzip the folder in your desired location
+3. Run the Blackjack application
 
-* Ensure you have the [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) installed
+<br>
 
-> NOTE: Downloading the .ZIP does not require having the .NET SDK installed as the release is self contained.
+**Download the Docker Image**
+1. Run the command below in your terminal
+```
+docker pull ghcr.io/deepthepatel/blackjack:latest
+```
+2. Run the command below. The ```-it``` flag ensures the image runs in interactive mode. You may rename ```blackjack-container```
+```
+docker run -it --name blackjack-container ghcr.io/deepthepatel/blackjack:latest
+```
+   
+*To run the app again with the existing container:*
+```
+docker start blackjack-container
+```
+```
+docker attach blackjack-container
+```
 
-* Ensure you have the proper libaries and packages installed (refer to the *Libraries and Packages* section below)
+> NOTE: After running the attach command, the terminal may appear to do nothing, press ```Enter``` to see the application running
 
-* Clone the repository to your local machine using the green `<> Code` button on the [main page](https://github.com/DeepThePatel/Blackjack)
+<br>
 
-* Open the project directory in your terminal using the IDE of your choice
-
-* Run `dotnet build`
-
-* Run `dotnet run`
+**Clone the Repository**
+1. Clone the project into a folder on your computer
+```
+git clone https://github.com/DeepThePatel/Blackjack.git
+```
+2. Ensure you have the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) installed
+3. Open the project folder in a new terminal in Visual Studio
+4. Run
+```
+dotnet build
+```
+5. Then
+```
+dotnet run
+```
 
 <br>
 <br>
 
 <h1>Libraries and Packages</h1>
 
-All packages can be downloaded via the NuGet Package Manager Console `Tools > NuGet Package Manager > Package Manager Console` in Visual Studio 2022 by running `Install-Package <package-name>`.
+All packages can be downloaded via the NuGet Package Manager Console `Tools > NuGet Package Manager > Package Manager Console` in Visual Studio 2022 by running:
+```
+Install-Package <package-name>
+```
+
+> NOTE: Downloading packages is unnecessary when downloading the .ZIP or Docker image. It is only necessary when cloning the repository.
 
 * Microsoft.Data.SqlClient 5.2.1
 
