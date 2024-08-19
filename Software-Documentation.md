@@ -25,6 +25,7 @@ _You may choose either of the three methods that best suits you_
 3. Run the Blackjack application
 
 <br>
+<br>
 
 **Download the Docker Image**
 1. Run the command below in your terminal
@@ -35,7 +36,9 @@ docker pull ghcr.io/deepthepatel/blackjack:latest
 ```
 docker run -it --name blackjack-container ghcr.io/deepthepatel/blackjack:latest
 ```
-   
+
+<br>  
+
 *To run the app again with the existing container:*
 ```
 docker start blackjack-container
@@ -46,6 +49,24 @@ docker attach blackjack-container
 
 > NOTE: After running the attach command, the terminal may appear to do nothing, press ```Enter``` to see the application running
 
+<br>
+
+*For whatever reason, if the `./publish` folder's contents are modified or deleted, delete the remaining contents and run:*
+```
+dotnet publish -c Release -o ./publish
+```
+
+Then
+```
+docker build -t blackjack-app .
+```
+
+Then
+```
+docker run -it --name blackjack-container ghcr.io/deepthepatel/blackjack:latest
+```
+
+<br>
 <br>
 
 **Clone the Repository**
