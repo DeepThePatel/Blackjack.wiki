@@ -1,6 +1,6 @@
 <h1>Blackjack Console Application Software Documentation</h1>
 
-**Application Version:** 1.4.1
+**Application Version:** 1.4.2
 
 **Programming Languages:** C#, SQL
 
