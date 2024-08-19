@@ -76,11 +76,12 @@ git clone https://github.com/DeepThePatel/Blackjack.git
 ```
 2. Ensure you have the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) installed
 3. Open the project folder in a new terminal in Visual Studio
-4. Run
+4. Download the [necessary packages](https://github.com/DeepThePatel/Blackjack/wiki/Software-Documentation#libraries-and-packages)
+5. Run
 ```
 dotnet build
 ```
-5. Then
+6. Then
 ```
 dotnet run
 ```
