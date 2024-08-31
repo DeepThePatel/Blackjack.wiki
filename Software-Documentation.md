@@ -1,6 +1,6 @@
 **Application Version:** 1.4.2
 
-**Programming Languages:** C#, SQL
+**Programming Languages:** C#, SQL, Docker
 
 **Framework:** .NET 8.0.303
 
